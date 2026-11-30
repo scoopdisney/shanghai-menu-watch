@@ -1,1 +1,70 @@
-
+p1: 品 定
+p1: 饮 限
+p1: 选 咸芝士风味拿铁 45 节
+p1: 精 Beverage 季 Limited
+p1: Salted Cheese Flavored Latte 473毫升/ml asonal
+p1: ected
+p1: e l S e
+p1: S
+p1: 鸳鸯咖啡 45
+p1: Yuan Yang Coffee 473毫升/ml
+p1: 精选
+p1: 啡
+p1: 咖
+p1: Selections
+p1: 遇
+p1: 浓 presso
+p1: *每单至多购买2套
+p1: s
+p1: e *Maximum two sets per transaction
+p1: N
+p1: 50
+p1: 缤纷奶盖水果茶 蜜桃风味冰茶 158
+p1: Tropical Fruit Tea with Cheese Milk Cap 650毫升/ml
+p1: 含达菲和朋友们吸管杯 450毫升/ml
+p1: Peach Flavored Iced Tea
+p1: with Duffy and Friends Souvenir Cup
+p1: 冻柠乳酸菌茶配香草奶盖 50
+p1: Iced Lemon Yogurt Flavored Tea with Vanilla Milk Cap 650毫升/ml
+p1: 玉米汁 98
+p1: 任选其一 (浓烈/低咖啡因)
+p1: 含可琦安纪念杯 380毫升/ml
+p1: Choose one from (Intenso, Decaffeinato)
+p1: 45
+p1: 泰式云朵奶茶
+p1: Corn Juice
+p1: Thai Flavored Milk Tea 473毫升/ml with CookieAnn Souvenir Cup
+p1: 30
+p1: 美式
+p1: Americano 473毫升/ml (冷 Cold)
+p1: 354毫升/ml (热 Hot)
+p1: 苹果风味茉莉花茶 58
+p1: 昔
+p1: 奶
+p1: Apple Flavored Jasmine Tea 354毫升/ml
+p1: Milkshake
+p1: 拿铁 35
+p1: Caffè Latte 473毫升/ml (冷 Cold)
+p1: 354毫升/ml (热 Hot)
+p1: 瓶装饮料 Bottle Drinks
+p1: 卡布奇诺 35
+p1: Cappuccino 473毫升/ml (冷 Cold)
+p1: 354毫升/ml (热 Hot)
+p1: 涵养泉 10
+p1: 550毫升/ml
+p1: 10岁生日庆典纪念款
+p1: KSF Natural Mineral Water
+p1: 10th Birthday Celebration Edition
+p1: *所有价格以人民币计算。*所有图片和重量仅供参考。
+p1: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。
+p1: 15 *All prices are in CNY. *All images and weights are for reference only.
+p1: 百事可乐
+p1: *Please inform Cast Members of any dietary restrictions on arrival at the restaurant.
+p1: 10岁生日庆典纪念款 600毫升/ml
+p1: 68
+p1: *软冰淇淋浆料由 倾情提供。*巧克力产品由M豆 倾情提供。 米妮草莓奶昔
+p1: Pepsi
+p1: *Soft serve ice cream slurries are provided by Mengniu. *Chocolate products are provided by M&M'S.
+p1: Minnie Strawberry Milkshake 473毫升/ml
+p1: 10th Birthday Celebration Edition
+p1: © DISNEY

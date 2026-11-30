@@ -1,1 +1,62 @@
-
+p1: 牛排菇叉烧三明治 85
+p1: 红豆香草冰淇淋蛋筒 58
+p1: 元/RMB
+p1: 元/RMB
+p1: Portobello and BBQ
+p1: 200克/g Red Bean and Vanilla 120克/g
+p1: Pork Sandwich
+p1: Ice Cream Cone
+p1: 川味炸鸡配土豆片 95
+p1: 元/RMB
+p1: Sichuan Spicy Chicken 230克/g
+p1: with Potato Chips
+p1: *套餐配以一杯473毫升无酒精冷饮(特色饮料除外)或550毫升涵养泉10岁生日庆典纪念款。
+p1: *Combo includes a 473ml non-alcoholic cold beverage (Specialty Drinks Excluded), 550ml KSF Natural Mineral Water 10th Birthday Celebration Edition.
+p1: *+5元可升级饮料为650毫升。 *+10元可升级饮料为354毫升美式。 *+15元可升级饮料为354毫升拿铁或卡布奇诺。
+p1: *+RMB 5 upgrade beverage to 650ml. *+RMB 10 upgrade beverage to 354ml Americano.
+p1: *+RMB 15 upgrade beverage to 354ml caffè latte or cappuccino.
+p1: *如果您有特殊餐饮需求，请在到达小食亭时主动告知演职人员。套餐中的蔬菜有可能根据季节变化提供替代食材，尽请谅解。所有蛋制品均采用非笼养鸡蛋。
+p1: 所有图片和重量仅供参考。所有价格以人民币计算。
+p1: *Please inform Cast Members of any dietary restrictions on arrival at the kiosk.© DISNEY/PIXAR
+p1: We may substitute different vegetables in any combo meal with the change of seasons. Thank you for your understanding. All egg products are from Cage-Free sources. All images and weights are for reference only. All prices are in CNY.
+p2: 饮料 Beverages
+p2: 美式 3O 涵养泉10岁生日庆典纪念款 10
+p2: 元/RMB 元/RMB
+p2: Americano (冷)473毫升/ml KSF Natural Mineral Water 10th Birthday 550毫升/ml
+p2: (热)354毫升/ml Celebration Edition
+p2: 卡布奇诺 35
+p2: 各式饮料 20
+p2: 元/RMB
+p2: 元/RMB
+p2: Cappuccino (热)354毫升/ml Assorted Beverages
+p2: 473毫升/ml
+p2: 25
+p2: 元/RMB
+p2: 拿铁 35 650毫升/ml
+p2: 元/RMB
+p2: Caffè Latte (冷)473毫升/ml
+p2: (热)354毫升/ml
+p2: 茗茶 20
+p2: 元/RMB
+p2: Tea 354毫升/ml
+p2: 芋圆奶茶 40
+p2: 元/RMB
+p2: Milk Tea with Taro Chews 354毫升/ml
+p2: 青岛啤酒/喜力啤酒 25
+p2: 元/RMB
+p2: Tsingtao Beer/Heineken Beer 330毫升/ml
+p2: 雪宝热巧克力 40
+p2: 元/RMB *根据法律规定，不得向18岁以下游客销售酒类商品。我们将查验购买者的有效身份
+p2: Olaf Hot Chocolate 354毫升/ml 证件以确认年龄。每单至多购买2杯。
+p2: *The sale of alcoholic beverages to Guests under 18 years old is prohibited by
+p2: law. We will check a valid form of ID to confirm age.
+p2: Maximum two cups per transaction.
+p2: *套餐配以一杯473毫升无酒精冷饮(特色饮料除外)或550毫升涵养泉10岁生日庆典纪念款。
+p2: *Combo includes a 473ml non-alcoholic cold beverage (Specialty Drinks Excluded), 550ml KSF Natural Mineral Water 10th Birthday Celebration Edition.
+p2: *+5元可升级饮料为650毫升。 *+10元可升级饮料为354毫升美式。 *+15元可升级饮料为354毫升拿铁或卡布奇诺。
+p2: *+RMB 5 upgrade beverage to 650ml. *+RMB 10 upgrade beverage to 354ml Americano.
+p2: *+RMB 15 upgrade beverage to 354ml caffè latte or cappuccino.
+p2: *如果您有特殊餐饮需求，请在到达小食亭时主动告知演职人员。套餐中的蔬菜有可能根据季节变化提供替代食材，尽请谅解。所有蛋制品均采用非笼养鸡蛋。
+p2: 所有图片和重量仅供参考。所有价格以人民币计算。
+p2: *Please inform Cast Members of any dietary restrictions on arrival at the kiosk.© DISNEY/PIXAR
+p2: We may substitute different vegetables in any combo meal with the change of seasons. Thank you for your understanding. All egg products are from Cage-Free sources. All images and weights are for reference only. All prices are in CNY.

@@ -1,1 +1,136 @@
-
+p1: 饮饮料料可可选选：：
+p1: 雪雪宝宝热热巧巧克克力力或或拿拿铁铁或或卡卡布布奇奇诺诺((冷冷447733毫毫升升//热热335544毫毫升升))
+p1: BBeevveerraaggeess cchhoossee ffrroomm OOllaaff HHoott CChhooccoollaattee oorr CCaaffèè LLaattee oorr CCaappuucciinnoo
+p1: ((CCoolldd 447733mmll//HHoott 335544mmll))
+p1: 9988
+p1: 2200克克//gg
+p1: 华夫配陈皮牛肉
+p1: Waffle with Braised Beef and Tangerine
+p1: 68元
+p1: /RMB
+p1: 200克/g
+p1: *所有蛋制品均采用非笼养鸡蛋。*All
+p1: egg products are from Cage-Free sources.
+p1: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。
+p1: *Please
+p1: inform Cast Members of any dietary restrictions on arrival at the restaurant.
+p1: *所有图片和重量仅供参考。*All images and weights are for reference only.
+p1: *所有价格以人民币计算。*All prices are in CNY.
+p1: © DISNEY
+p2: 呈献
+p2: 68
+p2: 元/RMB/120克/g
+p2: 任选1-2种口味/1-2 Flavors
+p2: 88
+p2: 元/RMB/180克/g
+p2: 任选1-3种口味/1-3 Flavors
+p2: 68
+p2: 元/RMB/120克/g
+p2: 任选1种口味/1 Flavor
+p2: 68
+p2: 元/RMB/135克/g
+p2: 任选1种口味/1 Flavor
+p2: 可选冰淇淋口味
+p2: FLAVOR TO CHOOSE 季
+p2: SEASO 节
+p2: 限
+p2: NAL
+p2: 甜 甜 圈 定
+p2: LIMI
+p2: 桂
+p2: 可可果 栗子 开心果 混合莓果 巧克力 TED
+p2: 肉 果 酱
+p2: 莓
+p2: 草
+p2: aC
+p2: nin
+p2: dn
+p2: t
+p2: S a u
+p2: uit M m n m
+p2: C C hestnut P y C e tr o n D o
+p2: ocoa Fr istachi o ixed Berr hocolat a J a
+p2: w y
+p2: b e r r
+p2: 啡&季节限 纪念品
+p2: 咖 定
+p2: C O F F E E A N D S O U V E N I R
+p2: S E A S O N A L L I M I T E D
+p2: 78
+p2: 生椰抹茶配开心果冰淇淋 元/RMB
+p2: Coconut and Matcha with 450毫升/ml
+p2: Pistachio Gelato
+p2: 68
+p2: 阿芙佳朵 元/RMB
+p2: Affogato 90克/g
+p2: 158
+p2: 元/RMB/165克/g
+p2: 任选1-2种口味/1-2 Flavors
+p2: 比特林咖啡 58
+p2: 元/RMB
+p2: Bicerin Coffee
+p2: 330毫升/ml
+p2: 58
+p2: 西西里咖啡 元/RMB
+p2: Sicilian Coffee 450毫升/ml
+p2: 拿铁 35
+p2: 元/RMB
+p2: Caffè Latte 354毫升/ml 473毫升/ml
+p2: (热Hot) (冷Cold)
+p2: 卡布奇诺 35
+p2: 元/RMB
+p2: Cappuccino
+p2: 354毫升/ml 473毫升/ml
+p2: (热Hot) (冷Cold)
+p2: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*所有价格以人民币计算。所有图片和重量仅供参考。
+p2: *Please inform Cast Members of any dietary restrictions on arrival at the restaurant. *All prices are in CNY. All images and weights are for reference only.
+p2: © DISNEY
+p3: 华夫和冰淇淋
+p3: WAFFLE AND ICE CREAM
+p3: 荐
+p3: 呈献
+p3: 推 mended
+p3: m
+p3: Reco
+p3: 华夫套餐 70元
+p3: /RMB
+p3: Waffle Combo
+p3: 华夫造型可选: 迪士尼玲娜贝儿/90克或唐老鸭/120克
+p3: 饮料可选: 拿铁或卡布奇诺(冷473毫升/热354毫升)
+p3: Waffle shape choose from Disney LinaBell/90g or Donald/120g
+p3: Beverages choose from Caffè Latte or Cappuccino (Cold 473ml/Hot 354ml)
+p3: 华夫配香草风味冰淇淋 68元 玲娜贝儿华夫 68元 肉豆蔻冰淇淋蛋筒 58元
+p3: /RMB /RMB /RMB
+p3: Waffle with Vanilla Flavored Ice Cream 240克/g 配配肉豆蔻冰淇淋 200克/g
+p3: Nutmeg Ice Cream Cone 120克/g
+p3: LinaBell Waffle with Nutmeg Ice Cream
+p3: *所有蛋制品均采用非笼养鸡蛋。*All egg products are from Cage-Free sources.
+p3: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*Please inform Cast Members of any dietary restrictions on arrival at the restaurant.
+p3: *所有图片和重量仅供参考。*All *所有价格以人民币计算。*All
+p3: images and weights are for reference only. prices are in CNY.
+p3: © DISNEY
+p4: 华夫蛋筒冰淇淋
+p4: SOFT SERVE WAFFLE CONE
+p4: 香草风味冰淇淋蛋筒 58元 巧克力风味冰淇淋蛋筒 58元 巧克力香草风味冰淇淋蛋筒 58元
+p4: /RMB /RMB /RMB
+p4: Vanilla Flavored Ice Cream Cone Chocolate Flavored Ice Cream Cone Chocolate & Vanilla Flavored
+p4: 120克/g 120克/g 120克/g
+p4: Ice Cream Cone
+p4: 咖啡和饮料 COFFEE AND BEVERAGE
+p4: 雪宝热巧克力 40元/RMB
+p4: 百事可乐10岁生日庆典纪念款 15元/RMB
+p4: Olaf Hot Chocolate 354毫升/ml
+p4: Pepsi 10th Birthday Celebration Edition 600毫升/ml
+p4: 拿铁 35元/RMB
+p4: Caffè Latte 354毫升/ml 473毫升/ml
+p4: 涵养泉10岁生日庆典纪念款 10元/RMB
+p4: (热/Hot) (冷/Cold)
+p4: 550毫升/ml
+p4: 卡布奇诺 KSF Natural Mineral Water
+p4: 35元/RMB
+p4: Cappuccino 354毫升/ml 473毫升/ml 10th Birthday Celebration Edition
+p4: (热/Hot) (冷/Cold)
+p4: *所有蛋制品均采用非笼养鸡蛋。*All egg products are from Cage-Free sources.
+p4: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*Please inform Cast Members of any dietary restrictions on arrival at the restaurant.
+p4: *所有图片和重量仅供参考。*All *所有价格以人民币计算。*All
+p4: images and weights are for reference only. prices are in CNY. © DISNEY

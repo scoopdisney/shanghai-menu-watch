@@ -78,242 +78,291 @@ p6: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人
 p6: *Please inform Cast Members of any dietary restrictions when arriving at the restaurant.*All price are in CNY and a 15% service charge is included.
 p6: *All weights are for reference only
 p6: © DISNEY
-p7: 绚景楼海鲜拼盘（3-4人分享）
-p7: Aurora seafood on ice - serves 3 to 4 persons
-p7: 整只龙虾,腌贻贝,鲜虾沙拉,酸柠汁扇贝,冰镇生蚝,番茄酱竹蛏,松露鲍鱼
-p7: Whole lobster, pickled mussels, prawn salad, scallop ceviche, chilled oysters,
-p7: razor clams & tomato jam, abalone & tru�e
-p7: RMB 1088
-p7: 10 克 /g
 p7: **A所ll 有ima图ge片s 仅are供 fo参r r考eference only
 p7: © DISNEY
-p8: 冷吃, 西瓜, 番茄, 烧椒酱
-p8: Chilled, watermelon, tomato, shao jiao
-p8: RMB 198
-p8: 绚景楼海鲜拼盘（1-2人分享）
-p8: Aurora seafood on ice - serves 1 to 2 persons
-p8: 酸柠汁龙虾,扇贝鞑靼,冰镇生蚝,冰镇鲍鱼,苹果竹蛏
-p8: Lobster ceviche, scallop tartare, chilled oysters, chilled abalone, razor clams with apple
-p8: RMB 688
-p8: 克
-p8: 500 /g
-p8: 绚景楼海鲜拼盘（3-4人分享）
-p8: Aurora seafood on ice - serves 3 to 4 persons
-p8: 整只龙虾,腌贻贝,鲜虾沙拉,酸柠汁扇贝,冰镇生蚝,番茄酱竹蛏,松露鲍鱼
-p8: Whole lobster, pickled mussels, prawn salad, scallop ceviche, chilled oysters, razor clams & tomato
-p8: jam, abalone & tru�e
-p8: RMB 1088
-p8: 克
-p8: 10 /g
-p8: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*以上价格均为人民币，并需加收15%服务费。*所有重量仅供参考
-p8: *Please inform Cast Members of any dietary restrictions when arriving at the restaurant.*All price are in CNY and are subject to a 15% service charge.
+p8: 绚景楼节日五道式套餐
+p8: Aurora Festive 5 Course Set Menu
+p8: 开胃菜
+p8: APPETIZER
+p8: 香腌酸橘汁金枪鱼，青柠，酸菜，莳萝酸奶油
+p8: Spiced tuna ceviche, lime, suan cai, dill crème fraiche
+p8: 80 克 /g
+p8: 汤
+p8: SOUP
+p8: 鸭肉清汤，鸭肉饺子，鲍鱼，香菇
+p8: Duck consommé, duck tortellini, abalone, shiitake mushroom
+p8: 180 克 /g
+p8: 海鲜
+p8: SEAFOOD
+p8: 海鲷鱼，贻贝，闷萝卜，毛豆，龙虾浓汤
+p8: Sea bream, mussels, braised daikon, soybeans, lobster bisque
+p8: 150 克 /g
+p8: 主菜
+p8: MAIN COURSE
+p8: 和牛里脊8+，洋葱奶油酱，黑松露孢子甘蓝，红酒汁
+p8: Mayura Station Wagyu tenderloin 8+, sauce soubise, tru�e brussels sprouts, red wine jus
+p8: 160 克 /g
+p8: 甜品
+p8: DESSERT
+p8: 桂花芭芭，香梨，茉莉花奶油，花雕糖浆
+p8: Osmanthus baba, poached pear, jasmine Chantilly, Shaoxing syrup
+p8: 100 克 /g
+p8: 饮品
+p8: DRINKS
+p8: 热红酒 (含酒精)
+p8: Mulled Wine (Alcoholic)
+p8: 180 毫 升 /ml
+p8: 或Or
+p8: 肉桂苹果红茶
+p8: Cinnamon Apple Black Tea
+p8: 毫 升
+p8: 200 /ml
+p8: 1021.00
+p8: 非年卡价格： 人民币
+p8: Non-Annual Pass Holders Price: RMB 1021.00
+p8: 843.00
+p8: 年卡价格： 人民币
+p8: Annual Pass Holders Price: RMB 843.00
+p8: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*以上价格均为人民币，15%服务费已含。*所有重量仅供参考
+p8: *Please inform Cast Members of any dietary restrictions when arriving at the restaurant.*All price are in CNY and a 15% service charge is included.
 p8: *All weights are for reference only
 p8: © DISNEY
-p9: 澳洲牛肉塔塔,鱼子酱,温热芝麻黄油包
-p9: Australian beef tartare, caviar, warm sesame brioche bun
-p9: RMB 238
+p9: 绚景楼海鲜拼盘（3-4人分享）
+p9: Aurora seafood on ice - serves 3 to 4 persons
+p9: 整只龙虾,腌贻贝,鲜虾沙拉,酸柠汁扇贝,冰镇生蚝,番茄酱竹蛏,松露鲍鱼
+p9: Whole lobster, pickled mussels, prawn salad, scallop ceviche, chilled oysters,
+p9: razor clams & tomato jam, abalone & tru�e
+p9: RMB 1088
+p9: 10 克 /g
 p9: **A所ll 有ima图ge片s 仅are供 fo参r r考eference only
 p9: © DISNEY
-p10: 开胃菜
-p10: APPETIZERS
+p10: 冷吃, 西瓜, 番茄, 烧椒酱
+p10: Chilled, watermelon, tomato, shao jiao
+p10: RMB 198
+p10: 绚景楼海鲜拼盘（1-2人分享）
+p10: Aurora seafood on ice - serves 1 to 2 persons
+p10: 酸柠汁龙虾,扇贝鞑靼,冰镇生蚝,冰镇鲍鱼,苹果竹蛏
+p10: Lobster ceviche, scallop tartare, chilled oysters, chilled abalone, razor clams with apple
+p10: RMB 688
+p10: 克
+p10: 500 /g
+p10: 绚景楼海鲜拼盘（3-4人分享）
+p10: Aurora seafood on ice - serves 3 to 4 persons
+p10: 整只龙虾,腌贻贝,鲜虾沙拉,酸柠汁扇贝,冰镇生蚝,番茄酱竹蛏,松露鲍鱼
+p10: Whole lobster, pickled mussels, prawn salad, scallop ceviche, chilled oysters, razor clams & tomato
+p10: jam, abalone & tru�e
+p10: RMB 1088
+p10: 克
+p10: 10 /g
 p10: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*以上价格均为人民币，并需加收15%服务费。*所有重量仅供参考
 p10: *Please inform Cast Members of any dietary restrictions when arriving at the restaurant.*All price are in CNY and are subject to a 15% service charge.
 p10: *All weights are for reference only
 p10: © DISNEY
-p11: 新西兰羊肉,土豆泥,蘑菇,小萝卜,黑蒜
-p11: New Zealand lamb, potato purée, mushrooms, baby turnip, black garlic
-p11: RMB 388
-p11: 220 克 /g
+p11: 澳洲牛肉塔塔,鱼子酱,温热芝麻黄油包
+p11: Australian beef tartare, caviar, warm sesame brioche bun
+p11: RMB 238
 p11: **A所ll 有ima图ge片s 仅are供 fo参r r考eference only
 p11: © DISNEY
-p12: 主菜
-p12: MAIN COURSES
-p12: 清蒸鳕鱼, 萝卜, 贻贝, 中式香肠, 米酒海鲜浓汤
-p12: Steamed cod, radish, mussels, Chinese sausage, rice wine bisque
-p12: RMB 388
-p12: 250 克 /g
-p12: 海鲷鱼, 迷你蔬菜, 香葱三文鱼籽黄酒汁
-p12: Sea bream, young vegetables, chive with salmon roe yellow wine sauce
-p12: RMB 288
-p12: 245 克 /g
-p12: 香烤猪排, 白豆, 青苹果, 扒茴香, 干葱
-p12: Roasted pork chop, white bean, green apple, grilled fennel, shallot
-p12: RMB 288
-p12: 360 克 /g
-p12: 新西兰羊肉, 土豆泥, 蘑菇, 小萝卜, 黑蒜
-p12: New Zealand lamb, potato purée, mushrooms, baby turnip, black garlic
-p12: RMB 388
-p12: 220 克 /g
+p12: 开胃菜
+p12: APPETIZERS
 p12: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*以上价格均为人民币，并需加收15%服务费。*所有重量仅供参考
 p12: *Please inform Cast Members of any dietary restrictions when arriving at the restaurant.*All price are in CNY and are subject to a 15% service charge.
 p12: *All weights are for reference only
 p12: © DISNEY
-p13: 龙虾,花雕酒,葱姜
-p13: Lobster, Shaoxing wine, ginger and scallions
-p13: RMB 588
-p13: 350 克 /g
+p13: 新西兰羊肉,土豆泥,蘑菇,小萝卜,黑蒜
+p13: New Zealand lamb, potato purée, mushrooms, baby turnip, black garlic
+p13: RMB 388
+p13: 220 克 /g
 p13: **A所ll 有ima图ge片s 仅are供 fo参r r考eference only
 p13: © DISNEY
-p14: 鲜活海鲜缸
-p14: LIVE SEAFOOD FROM TANK
-p14: 龙虾
-p14: Lobster
-p14: 松露X.O黄油
-p14: Tru�e and X.O butter
-p14: RMB 588
-p14: 320 克 /g
-p14: 花雕酒, 葱姜
-p14: Shaoxing wine, ginger and scallions
-p14: RMB 588
-p14: 350 克 /g
-p14: 花椒, 豆瓣酱
-p14: Sichuan peppercorns, chili bean paste
-p14: RMB 588
-p14: 克
-p14: 170 /g
-p14: 法式 焗 龙虾, 芝士, 香草
-p14: Thermidor, cheese, soft herbs
-p14: RMB 588
-p14: 克
-p14: 370 /g
-p14: 享受从绚景楼海鲜缸精选的优质海鲜,
-p14: 精心准备和烹饪您的喜好
-p14: From Tank to Table: Choose your premium live seafood
-p14: from the Aurora tank and have it prepared perfectly to your liking.
+p14: 主菜
+p14: MAIN COURSES
+p14: 清蒸鳕鱼, 萝卜, 贻贝, 中式香肠, 米酒海鲜浓汤
+p14: Steamed cod, radish, mussels, Chinese sausage, rice wine bisque
+p14: RMB 388
+p14: 250 克 /g
+p14: 海鲷鱼, 迷你蔬菜, 香葱三文鱼籽黄酒汁
+p14: Sea bream, young vegetables, chive with salmon roe yellow wine sauce
+p14: RMB 288
+p14: 245 克 /g
+p14: 香烤猪排, 白豆, 青苹果, 扒茴香, 干葱
+p14: Roasted pork chop, white bean, green apple, grilled fennel, shallot
+p14: RMB 288
+p14: 360 克 /g
+p14: 新西兰羊肉, 土豆泥, 蘑菇, 小萝卜, 黑蒜
+p14: New Zealand lamb, potato purée, mushrooms, baby turnip, black garlic
+p14: RMB 388
+p14: 220 克 /g
 p14: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*以上价格均为人民币，并需加收15%服务费。*所有重量仅供参考
-p14: *Please inform Cast Members of any dietary restrictions when arriving at the restaurant.*All prices are in CNY and are subject to a 15% service charge.
+p14: *Please inform Cast Members of any dietary restrictions when arriving at the restaurant.*All price are in CNY and are subject to a 15% service charge.
 p14: *All weights are for reference only
-p15: 鱼子酱牛排
-p15: Steak and Caviar
-p15: 和牛里脊8+200克,鱼子酱30克
-p15: 200g Tenderloin 8+, Mayura Station Wagyu, 30g caviar
-p15: RMB 988
+p14: © DISNEY
+p15: 龙虾,花雕酒,葱姜
+p15: Lobster, Shaoxing wine, ginger and scallions
+p15: RMB 588
+p15: 350 克 /g
 p15: **A所ll 有ima图ge片s 仅are供 fo参r r考eference only
 p15: © DISNEY
-p16: MAYURA STATION" 巧克力饲养"
-p16: 全血和牛500天谷物饲养
-p16: MAYURA STATION ‘CHOCOLATE FED’
-p16: FULL BLOOD WAGYU 500 DAYS GRAIN FED
-p16: 只有最品质优良的日本黑头和牛才会被选中,
-p16: 进入独特的谷饲养计划, 饲养周期至少为500天。
-p16: 每天喂牛2公斤牛奶巧克力, 以创造出品质卓越, 质地细腻,
-p16: 黄油味和柔嫩的牛肉。
-p16: Only high quality Japanese Black-haired Wagyu cattle are selected for our unique
-p16: grain-feeding program, which lasts a minimum of 500 days.
-p16: A cornerstone of this process is the cattle's daily ration of 2kg of milk chocolate. This
-p16: extended regimen is designed to develop beef of high quality, renowned for its ��ne
-p16: texture, buttery ��avor, and exceptional tenderness.
-p17: 海陆
-p17: Land and Sea
-p17: 和牛里脊8+ 200克,半只龙虾,松露汁
-p17: 200g Tenderloin 8+, Mayura Station Wagyu, roasted half lobster, tru�e jus
-p17: RMB 8
+p16: 鲜活海鲜缸
+p16: LIVE SEAFOOD FROM TANK
+p16: 龙虾
+p16: Lobster
+p16: 松露X.O黄油
+p16: Tru�e and X.O butter
+p16: RMB 588
+p16: 320 克 /g
+p16: 花雕酒, 葱姜
+p16: Shaoxing wine, ginger and scallions
+p16: RMB 588
+p16: 350 克 /g
+p16: 花椒, 豆瓣酱
+p16: Sichuan peppercorns, chili bean paste
+p16: RMB 588
+p16: 克
+p16: 170 /g
+p16: 法式 焗 龙虾, 芝士, 香草
+p16: Thermidor, cheese, soft herbs
+p16: RMB 588
+p16: 克
+p16: 370 /g
+p16: 享受从绚景楼海鲜缸精选的优质海鲜,
+p16: 精心准备和烹饪您的喜好
+p16: From Tank to Table: Choose your premium live seafood
+p16: from the Aurora tank and have it prepared perfectly to your liking.
+p16: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*以上价格均为人民币，并需加收15%服务费。*所有重量仅供参考
+p16: *Please inform Cast Members of any dietary restrictions when arriving at the restaurant.*All prices are in CNY and are subject to a 15% service charge.
+p16: *All weights are for reference only
+p17: 鱼子酱牛排
+p17: Steak and Caviar
+p17: 和牛里脊8+200克,鱼子酱30克
+p17: 200g Tenderloin 8+, Mayura Station Wagyu, 30g caviar
+p17: RMB 988
 p17: **A所ll 有ima图ge片s 仅are供 fo参r r考eference only
 p17: © DISNEY
-p18: 和牛西冷8+, 澳大利亚
-p18: Striploin 8+, Mayura Station Wagyu, Australia
-p18: RMB 588
-p18: 200 克 /g
-p18: 和牛里脊8+, 澳大利亚
-p18: Tenderloin 8+, Mayura Station Wagyu, Australia
-p18: RMB 688
-p18: 克
-p18: 200 /g
-p18: 和牛肉眼8+, 澳大利亚
-p18: Ribeye 8+, Mayura Station Wagyu, Australia
-p18: RMB 788
-p18: 克
-p18: 250 /g
-p18: 海陆
-p18: Land and Sea
-p18: 和牛里脊8+ 200克,半只龙虾,松露汁
-p18: 200g Tenderloin 8+, Mayura Station Wagyu, roasted half lobster, tru�e jus
-p18: RMB 8
-p18: 鱼子酱牛排
-p18: Steak and Caviar
-p18: 和牛里脊8+ 200克,鱼子酱30克
-p18: 200g Tenderloin 8+, Mayura Station Wagyu, 30g caviar
-p18: RMB 988
-p18: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*以上价格均为人民币，并需加收15%服务费。*所有重量仅供参考
-p18: *Please inform Cast Members of any dietary restrictions when arriving at the restaurant.*All prices are in CNY and are subject to a 15% service charge.
-p18: *All weights are for reference only
-p19: 谷饲安格斯战斧牛排3+ 1.3kg
-p19: 1.3kg Grain-fed Black Angus Tomahawk 3+
-p19: RMB 1588
-p19: 克
-p19: 1300 /g
+p18: MAYURA STATION" 巧克力饲养"
+p18: 全血和牛500天谷物饲养
+p18: MAYURA STATION ‘CHOCOLATE FED’
+p18: FULL BLOOD WAGYU 500 DAYS GRAIN FED
+p18: 只有最品质优良的日本黑头和牛才会被选中,
+p18: 进入独特的谷饲养计划, 饲养周期至少为500天。
+p18: 每天喂牛2公斤牛奶巧克力, 以创造出品质卓越, 质地细腻,
+p18: 黄油味和柔嫩的牛肉。
+p18: Only high quality Japanese Black-haired Wagyu cattle are selected for our unique
+p18: grain-feeding program, which lasts a minimum of 500 days.
+p18: A cornerstone of this process is the cattle's daily ration of 2kg of milk chocolate. This
+p18: extended regimen is designed to develop beef of high quality, renowned for its ��ne
+p18: texture, buttery ��avor, and exceptional tenderness.
+p19: 海陆
+p19: Land and Sea
+p19: 和牛里脊8+ 200克,半只龙虾,松露汁
+p19: 200g Tenderloin 8+, Mayura Station Wagyu, roasted half lobster, tru�e jus
+p19: RMB 8
 p19: **A所ll 有ima图ge片s 仅are供 fo参r r考eference only
 p19: © DISNEY
-p20: 战斧牛排
-p20: Tomahawk
-p20: 谷饲安格斯战斧牛排3+ 1.3kg
-p20: 1.3kg Grain-fed Black Angus Tomahawk 3+
-p20: RMB 1588
+p20: 和牛西冷8+, 澳大利亚
+p20: Striploin 8+, Mayura Station Wagyu, Australia
+p20: RMB 588
+p20: 200 克 /g
+p20: 和牛里脊8+, 澳大利亚
+p20: Tenderloin 8+, Mayura Station Wagyu, Australia
+p20: RMB 688
 p20: 克
-p20: 1300 /g
-p20: 可选两种酱汁和两种配菜
-p20: Served with 2 side dishes and 2 sauces
-p20: 酱汁
-p20: SAUCES
-p20: 红酒汁, 黑椒汁, 蘑菇汁, 魔鬼汁, 芥末蛋黄奶油汁, 阿根廷香辣酱, 松露黄油
-p20: Red wine jus, black pepper, mushroom, diablo, mustard béarnaise, chimichurri,
-p20: tru�e butter
-p20: 配菜
-p20: SIDES
-p20: 扒迷你西兰花, 格里比什酱, 咸蛋黄
-p20: Grilled broccolini, sauce gribiche, salted egg yolk
-p20: RMB 58
+p20: 200 /g
+p20: 和牛肉眼8+, 澳大利亚
+p20: Ribeye 8+, Mayura Station Wagyu, Australia
+p20: RMB 788
 p20: 克
-p20: 150 /g
-p20: 风琴土豆, 大蒜, 百里香, 酸奶油, 香葱
-p20: Hasselback potato, garlic, thyme, sour cream, chives
-p20: RMB 58
-p20: 克
-p20: 220 /g
-p20: 蘑菇, 松露奶油, 香草
-p20: Mushrooms, tru�e cream, soft herbs
-p20: RMB 68
-p20: 120 克 /g
-p20: 松露土豆泥
-p20: Tru�e potato mousseline
-p20: RMB 68
-p20: 克
-p20: 220 /g
-p20: 田园色拉
-p20: Garden salad
-p20: RMB 58
-p20: 克
-p20: 100 /g
+p20: 250 /g
+p20: 海陆
+p20: Land and Sea
+p20: 和牛里脊8+ 200克,半只龙虾,松露汁
+p20: 200g Tenderloin 8+, Mayura Station Wagyu, roasted half lobster, tru�e jus
+p20: RMB 8
+p20: 鱼子酱牛排
+p20: Steak and Caviar
+p20: 和牛里脊8+ 200克,鱼子酱30克
+p20: 200g Tenderloin 8+, Mayura Station Wagyu, 30g caviar
+p20: RMB 988
 p20: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*以上价格均为人民币，并需加收15%服务费。*所有重量仅供参考
 p20: *Please inform Cast Members of any dietary restrictions when arriving at the restaurant.*All prices are in CNY and are subject to a 15% service charge.
 p20: *All weights are for reference only
-p21: "中国花园"龙井奶油,柑橘蛋白霜,青苹果冰霜
-p21: ‘Chinese garden’ Longjing crémeux, citrus meringue, green apple sorbet
-p21: RMB 108
-p21: 90 克 /g
+p21: 谷饲安格斯战斧牛排3+ 1.3kg
+p21: 1.3kg Grain-fed Black Angus Tomahawk 3+
+p21: RMB 1588
+p21: 克
+p21: 1300 /g
 p21: **A所ll 有ima图ge片s 仅are供 fo参r r考eference only
 p21: © DISNEY
-p22: 甜品
-p22: DESSERTS
-p22: 威士忌和巧克力奶油, 牛奶焦糖, 豆蔻梨冰霜
-p22: Whiskey and chocolate cream, dulce de leche, pear and cardamon sorbet
-p22: RMB 98
+p22: 战斧牛排
+p22: Tomahawk
+p22: 谷饲安格斯战斧牛排3+ 1.3kg
+p22: 1.3kg Grain-fed Black Angus Tomahawk 3+
+p22: RMB 1588
 p22: 克
-p22: 110 /g
-p22: 百香果蜜瓜千层酥, 椰子雪绒, 味噌奶油焦糖
-p22: Passionfruit and melon mille-feuille, coconut snow, miso butterscotch
-p22: RMB 98
+p22: 1300 /g
+p22: 可选两种酱汁和两种配菜
+p22: Served with 2 side dishes and 2 sauces
+p22: 酱汁
+p22: SAUCES
+p22: 红酒汁, 黑椒汁, 蘑菇汁, 魔鬼汁, 芥末蛋黄奶油汁, 阿根廷香辣酱, 松露黄油
+p22: Red wine jus, black pepper, mushroom, diablo, mustard béarnaise, chimichurri,
+p22: tru�e butter
+p22: 配菜
+p22: SIDES
+p22: 扒迷你西兰花, 格里比什酱, 咸蛋黄
+p22: Grilled broccolini, sauce gribiche, salted egg yolk
+p22: RMB 58
+p22: 克
+p22: 150 /g
+p22: 风琴土豆, 大蒜, 百里香, 酸奶油, 香葱
+p22: Hasselback potato, garlic, thyme, sour cream, chives
+p22: RMB 58
+p22: 克
+p22: 220 /g
+p22: 蘑菇, 松露奶油, 香草
+p22: Mushrooms, tru�e cream, soft herbs
+p22: RMB 68
 p22: 120 克 /g
-p22: "中国花园"龙井奶油, 柑橘蛋白霜, 青苹果冰霜
-p22: ‘Chinese garden’ Longjing crémeux, citrus meringue, green apple sorbet
-p22: RMB 108
+p22: 松露土豆泥
+p22: Tru�e potato mousseline
+p22: RMB 68
 p22: 克
-p22: 90 /g
-p22: 巧克力舒芙蕾, 黑豆, 芝麻冰淇淋, 柑橘花椒薄脆
-p22: Chocolate sou�e, black bean, sesame ice cream, tangerine & Sichuan tuille
-p22: RMB 108
+p22: 220 /g
+p22: 田园色拉
+p22: Garden salad
+p22: RMB 58
 p22: 克
-p22: 240 /g
+p22: 100 /g
 p22: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*以上价格均为人民币，并需加收15%服务费。*所有重量仅供参考
 p22: *Please inform Cast Members of any dietary restrictions when arriving at the restaurant.*All prices are in CNY and are subject to a 15% service charge.
 p22: *All weights are for reference only
+p23: "中国花园"龙井奶油,柑橘蛋白霜,青苹果冰霜
+p23: ‘Chinese garden’ Longjing crémeux, citrus meringue, green apple sorbet
+p23: RMB 108
+p23: 90 克 /g
+p23: **A所ll 有ima图ge片s 仅are供 fo参r r考eference only
+p23: © DISNEY
+p24: 甜品
+p24: DESSERTS
+p24: 威士忌和巧克力奶油, 牛奶焦糖, 豆蔻梨冰霜
+p24: Whiskey and chocolate cream, dulce de leche, pear and cardamon sorbet
+p24: RMB 98
+p24: 克
+p24: 110 /g
+p24: 百香果蜜瓜千层酥, 椰子雪绒, 味噌奶油焦糖
+p24: Passionfruit and melon mille-feuille, coconut snow, miso butterscotch
+p24: RMB 98
+p24: 120 克 /g
+p24: "中国花园"龙井奶油, 柑橘蛋白霜, 青苹果冰霜
+p24: ‘Chinese garden’ Longjing crémeux, citrus meringue, green apple sorbet
+p24: RMB 108
+p24: 克
+p24: 90 /g
+p24: 巧克力舒芙蕾, 黑豆, 芝麻冰淇淋, 柑橘花椒薄脆
+p24: Chocolate sou�e, black bean, sesame ice cream, tangerine & Sichuan tuille
+p24: RMB 108
+p24: 克
+p24: 240 /g
+p24: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。*以上价格均为人民币，并需加收15%服务费。*所有重量仅供参考
+p24: *Please inform Cast Members of any dietary restrictions when arriving at the restaurant.*All prices are in CNY and are subject to a 15% service charge.
+p24: *All weights are for reference only

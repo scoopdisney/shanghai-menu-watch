@@ -1,1 +1,46 @@
-
+p1: 提摩太小吃
+p1: Timothy’s Treats
+p1: 荐
+p1: 推
+p1: Recommended
+p1: 美式芝士热狗套餐 芝士泡菜热狗配芝麻花生酱套餐
+p1: American Cheese Hot Dog Combo Cheese Hot Dog with Pickled Vegetable
+p1: 80
+p1: and Sesame Peanut Sauce Combo
+p1: 元/RMB/130克/g
+p1: 80
+p1: 元/RMB/140克/g
+p1: *套餐内可选饮料：
+p1: 百事可乐10岁生日庆典纪念款或康师傅冰红茶低糖高纤10岁生日庆典搭子瓶
+p1: *Combo includes a bottle of Pepsi 10th Birthday Celebration Edition or KSF Ice Tea Low Sugar High Fiber 10th Birthday Celebration Pal Edition
+p1: 40 10
+p1: 雪宝热巧克力 涵养泉10岁生日庆典纪念款
+p1: 元/RMB 元/RMB
+p1: 354毫升/ml KSF Natural Mineral Water 550毫升/ml
+p1: Olaf Hot Chocolate
+p1: 10th Birthday Celebration Edition
+p1: 苹果风味茉莉花茶 58
+p1: 元/RMB 15
+p1: 百事可乐10岁生日庆典纪念款
+p1: 元/RMB
+p1: Apple Flavored Jasmine Tea 354毫升/ml
+p1: Pepsi 10th Birthday Celebration Edition 600毫升/ml
+p1: 美式 30
+p1: 元/RMB 15
+p1: 佳得乐蓝莓味
+p1: 元/RMB
+p1: Americano (冷)473毫升/ml
+p1: (热)354毫升/ml Gatorade Blueberry 600毫升/ml
+p1: 拿铁 35
+p1: 元/RMB
+p1: 康师傅冰红茶低糖高纤 15
+p1: (冷)473毫升/ml 元/RMB
+p1: Caffè Latte
+p1: (热)354毫升/ml 10岁生日庆典搭子瓶 500毫升/ml
+p1: K S F I ce T e a L o w S u g a r H i g h F ib e r
+p1: 卡布奇诺 35
+p1: 元/RMB 10 t h B ir t h d a y C e l eb r a t i o n P a l E d it i on
+p1: (热)354毫升/ml
+p1: Cappuccino
+p1: *所有蛋制品均采用非笼养鸡蛋。如果您有特殊餐饮需求，请在到达小食亭时主动告知演职人员。所有图片和重量仅供参考。所有价格以人民币计算。
+p1: © DISNEY *All egg products are from Cage-Free sources. Please inform Cast Members of any dietary restrictions on arrival at the kiosk. All images and weights are for reference only. All prices are in CNY.
