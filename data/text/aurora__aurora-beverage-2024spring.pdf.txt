@@ -165,13 +165,13 @@ p7: Tonic Water
 p7: 咖啡
 p7: 杯/
 p7: Co�fee Cup
-p7: 咖啡
+p7: 美式
 p7: RMB 48
-p7: Co�fee
+p7: Americano
 p7: 180 毫 升 /ml
 p7: 拿铁
 p7: RMB 48
-p7: Ca�fé Latte
+p7: Ca�fè Latte
 p7: 180 毫 升 /ml
 p7: 卡布奇诺
 p7: RMB 48
@@ -187,8 +187,8 @@ p8: 位/
 p8: Person
 p8: Chinese Tea
 p8: 180 毫 升 /ml
-p8: 普洱/铁观音/茉莉花 RMB 48
-p8: Pu’er/Tieguanyin/Jasmine
+p8: 龙井/茉莉花/乌龙/普洱/金骏眉 RMB 48
+p8: Longjing/Jasmine/Oolong/Pu’er/Jinjunmei
 p8: 西式茶
 p8: 位/
 p8: Person
