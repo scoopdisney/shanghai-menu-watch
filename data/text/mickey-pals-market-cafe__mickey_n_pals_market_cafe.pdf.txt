@@ -186,25 +186,31 @@ p3: We will check a valid form of ID to confirm age.
 p3: Maximum two cups per transaction.
 p3: 354毫升/ml
 p3: Tea
-p3: 儿童餐 KIDS' MEAL
 p3: 素食
-p3: VEGETARIAN MEAL
+p3: VEGETARIAN MEAL 儿童餐 KIDS' MEAL
 p3: 番茄牛腩配米饭 55
-p3: Tomato Beef Brisket with Rice 270克/g
 p3: 卤豆腐素食拌饭 89
+p3: Tomato Beef Brisket with Rice 270克/g
+p3: Braised Tofu Vegetarian 480克/g
+p3: Bibimbap Rice Bowl
 p3: *包含一盒190毫升蒙牛未来星牛奶或一杯250毫升无酒精冷饮(特色饮料除外)
-p3: Braised Tofu Vegetarian
-p3: 480克/g 或一瓶350毫升康师傅涵养泉及苹果泥一份
-p3: Bibimbap Rice Bowl *Includes a 190ml Mengniu Future Star Milk or a 250ml non-alcoholic cold beverage (Specialty Drinks Excluded)
+p3: 或一瓶350毫升康师傅涵养泉及苹果泥一份
+p3: *Includes a 190ml Mengniu Future Star Milk or a 250ml non-alcoholic cold beverage (Specialty Drinks Excluded)
 p3: or 350ml KSF Natural Mineral Water and Apple Puree
+p3: 配餐
+p3: SIDE DISHES
 p3: **K儿id童's m套e餐nu适 ap用p于lie年s to龄 c3hi周ldr岁en( 含ag)e至d 31 1to周 11岁 y(e含ar)s 的old儿 (b童oth inclusive)
-p3: 配餐 SIDE DISHES
-p3: 素鸡烧笋 30 新鲜水果杯 25
-p3: Braised Bean Curd with Bamboo Shoot Fresh Fruit Cup 220克/g
-p3: 150克/g
-p3: 清炒西兰花配芝麻酱 30 米饭 5
-p3: Stir-fried Broccoli with Sesame Sauce Rice
-p3: 120克/g 250克/g
+p3: 素鸡烧笋
+p3: 30 甜品
+p3: DESSERTS
+p3: Braised Bean Curd with Bamboo Shoot 150克/g
+p3: 30
+p3: 清炒西兰花配芝麻酱
+p3: 新鲜水果杯 25
+p3: Stir-fried Broccoli with Sesame Sauce 120克/g
+p3: Fresh Fruit Cup 220克/g
+p3: 米饭 5
+p3: Rice 250克/g
 p3: *所有蛋制品均采用非笼养鸡蛋。 *所有价格以人民币计算。所有图片和重量仅供参考。
 p3: *如果您有特殊餐饮需求，请在到达餐厅时主动告知演职人员。 *套餐中的蔬菜有可能根据季节变化提供替代食材，尽请谅解。
 p3: *All egg products are from Cage-Free sources. *All prices are in CNY. All images and weights are for reference only.
